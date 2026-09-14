@@ -1,0 +1,6 @@
+*.o
+/main
+main-clang.exe
+threaded-clang.exe
+native-bench.exe
+tests/artifacts/

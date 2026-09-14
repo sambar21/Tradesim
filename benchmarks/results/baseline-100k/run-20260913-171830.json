@@ -1,0 +1,66 @@
+{
+  "schema": "tradesim-benchmark/v1",
+  "created_at": "2026-09-13T21:18:30.850453+00:00",
+  "engine": "main-clang.exe",
+  "engine_label": "legacy-single-threaded",
+  "build_label": "clang22.1.8-c++17-O2",
+  "git_revision": "db477d11b4f5b1d4419e2367f366c4f67e638825",
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.7",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD"
+  },
+  "workload": {
+    "orders": 100000,
+    "symbols": 16,
+    "clients": 256,
+    "seed": 20260913,
+    "input_bytes": 3894793,
+    "sha256": "740743f2c3662768c49e78eff0f13360a25f19493d4716b66655826803ecde1f",
+    "ioc_rate": 0.05,
+    "expiring_rate": 0.05
+  },
+  "protocol": {
+    "warmups": 1,
+    "repeats": 3,
+    "latency_percentiles": null,
+    "concurrency": null
+  },
+  "runs": [
+    {
+      "elapsed_ns": 145373400,
+      "elapsed_seconds": 0.1453734,
+      "return_code": 0,
+      "valid": true,
+      "error": null,
+      "stdout_bytes": 167,
+      "stderr_bytes": 0,
+      "orders_per_second": 687883.7531487878
+    },
+    {
+      "elapsed_ns": 145964500,
+      "elapsed_seconds": 0.1459645,
+      "return_code": 0,
+      "valid": true,
+      "error": null,
+      "stdout_bytes": 167,
+      "stderr_bytes": 0,
+      "orders_per_second": 685098.088918881
+    },
+    {
+      "elapsed_ns": 146448800,
+      "elapsed_seconds": 0.1464488,
+      "return_code": 0,
+      "valid": true,
+      "error": null,
+      "stdout_bytes": 167,
+      "stderr_bytes": 0,
+      "orders_per_second": 682832.4984567986
+    }
+  ],
+  "summary": {
+    "valid_runs": 3,
+    "median_orders_per_second": 685098.088918881
+  }
+}

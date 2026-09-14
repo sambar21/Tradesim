@@ -1,0 +1,12 @@
+{
+  "profile": "mixed",
+  "seed": 20260913,
+  "orders": 100000,
+  "symbols": 16,
+  "clients": 256,
+  "repeats": 3,
+  "warmups": 1,
+  "ioc_rate": 0.05,
+  "expiring_rate": 0.05,
+  "output_dir": "benchmarks/results"
+}

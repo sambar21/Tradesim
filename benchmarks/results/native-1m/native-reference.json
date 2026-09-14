@@ -1,0 +1,15 @@
+{
+  "schema": "tradesim-native-benchmark/v1",
+  "date": "2026-09-13",
+  "mode": "reference",
+  "orders": 1000000,
+  "symbols": 16,
+  "clients": 256,
+  "workers": 4,
+  "warmups": 1,
+  "repeats": 3,
+  "median_orders_per_second": 1368942.634,
+  "trades": 786787,
+  "fill_digest": "3e22ff3ebcbfe6e0",
+  "input": "../baseline-1m/workload-20260913-1000000-16-256.txt"
+}
