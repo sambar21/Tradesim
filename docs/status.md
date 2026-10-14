@@ -1,11 +1,11 @@
-# Resume bullet progress
+# Implementation status
 
-This document maps each desired resume claim to implemented behavior and
-remaining evidence.
+This document maps each project goal to implemented behavior and remaining
+evidence.
 
-## Bullet one
+## Goal one: matching engine and throughput
 
-Desired claim: built a C++ exchange matching engine with price-time priority
+Target: a C++ exchange matching engine with price-time priority
 and order-book processing for 1M or more orders, improving throughput 2.3x over
 a single-threaded baseline with a multithreaded thread pool.
 
@@ -29,9 +29,9 @@ Completion estimate: the functional foundation is complete. The remaining work
 is integrating risk, P&L, and cancellation into the workers, then running
 concurrent latency and measured comparison.
 
-## Bullet two
+## Goal two: risk controls
 
-Desired claim: implemented per-symbol position limits and aggregate notional
+Target: per-symbol position limits and aggregate notional
 circuit breakers that reject orders when thresholds are breached.
 
 Current status:
@@ -43,13 +43,13 @@ Current status:
 - Resting-order risk reservation: not complete. Current checks are conservative
   full-order admission checks.
 
-Completion estimate: close for the scoped resume claim. Reservation-aware risk
-is a follow-up hardening item, not a prerequisite for the first version of the
-bullet if the limitation is documented.
+Completion estimate: close for the scoped goal. Reservation-aware risk
+is a follow-up hardening item, not a prerequisite for the first version if the
+limitation is documented.
 
-## Bullet three
+## Goal three: latency and P&L
 
-Desired claim: measured p50, p99, and p999 per-order latency under concurrent
+Target: measured p50, p99, and p999 per-order latency under concurrent
 stress and tracked live mark-to-market P&L after every fill.
 
 Current status:
@@ -65,9 +65,7 @@ Current status:
 Completion estimate: P&L is close for the scoped version. The concurrent
 latency claim depends on the threaded engine and stress protocol.
 
-## Honest current resume position
-
-Today the strongest accurate description is:
+## Current accurate summary
 
 "Built and benchmarked a C++ single-threaded exchange simulator with
 price-time matching, deterministic 1M-order replay, pre-trade risk checks,

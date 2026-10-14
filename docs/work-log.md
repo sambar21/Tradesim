@@ -15,13 +15,12 @@ Result: repository available on the `main` branch at the initial commit.
 
 ## 2026-09-13: initial assessment
 
-Problem: the desired resume bullets described a threaded exchange engine with
+Problem: the original goals described a threaded exchange engine with
 risk, P&L, and latency, but the repository was a small single-threaded CLI
 simulator.
 
 Solution: audited the source and separated the existing behavior from the
-desired behavior. Created a staged scope, architecture, roadmap, and resume
-draft.
+desired behavior. Created a staged scope, architecture, and roadmap.
 
 Result: the project boundary now excludes networking, persistence, market data,
 and unsupported exchange features.

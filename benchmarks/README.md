@@ -4,7 +4,7 @@ This directory owns the performance evidence for TradeSim. It is intentionally
 separate from the matching-engine implementation so that the workload,
 measurement method, and results remain stable while the engine changes.
 
-The project scope, architecture, roadmap, and resume wording are maintained in
+The project scope, architecture, and roadmap are maintained in
 the repository root and `docs/` directory.
 
 ## Contents

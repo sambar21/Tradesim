@@ -1,7 +1,7 @@
 # Implementation roadmap
 
 This roadmap is intentionally limited to the smallest project that supports a
-credible exchange-engine resume project.
+credible exchange-engine project.
 
 The detailed performance rework needed for the 2.3x stretch target is in
 `docs/major-rework-plan.md`.
@@ -38,7 +38,7 @@ after each refactor.
 
 Status: complete for the first scoped version.
 
-Goal: add the resume-worthy trading controls without building a full account
+Goal: add the core trading controls without building a full account
 system.
 
 - per-client, per-symbol position limits
@@ -81,13 +81,13 @@ Goal: test a practical parallel design with clear ownership.
 Exit gate: threaded output matches the reference engine and performance is
 reported for at least three worker configurations.
 
-## Phase 5: evidence and resume packaging
+## Phase 5: evidence and reporting
 
 - rerun the exact baseline and threaded workloads
 - report median throughput across repetitions
 - report p50, p99, and p999 latency
 - explain hardware, compiler, build flags, and workload mix
-- update the resume draft with measured numbers only
+- update the README with measured numbers only
 
-Exit gate: every resume claim links to a result file and a documented test
+Exit gate: every performance claim links to a result file and a documented test
 configuration.

@@ -85,18 +85,18 @@ with the original uninstrumented baseline.
 requested. Throughput comparisons use matching instrumentation settings, while
 latency claims use the native samples.
 
-## BL-009 - Original project description was broader than the implementation
+## BL-009 - Original project goals were broader than the implementation
 
-**Observed:** The desired resume bullets implied risk controls, live P&L, a
+**Observed:** The original goals implied risk controls, live P&L, a
 thread pool, and 2.3x improvement, but the repository initially had none of
 those features or measurements.
 
 **Impact:** Implementing everything at once would make the project difficult to
-validate and would risk unsupported resume claims.
+validate and would risk unsupported performance claims.
 
 **Disposition:** The scope is now a staged single-process exchange core with a
 reference implementation, explicit risk and accounting phases, symbol-owned
-concurrency, and evidence gates before each resume claim.
+concurrency, and evidence gates before each claim.
 
 ## BL-010 - Current risk checks do not reserve resting-order exposure
 
@@ -151,7 +151,7 @@ preserving the fill sequence for one incoming order.
 equivalent fills, but its accounting output is limited to aggregate notional.
 
 **Impact:** It cannot yet support the full risk, P&L, cancellation, or concurrent
-latency resume claims.
+latency claims.
 
 **Disposition:** Treat it as a matching-only prototype. Integrate a shared
 ledger and routed lifecycle events before claiming final threaded throughput.

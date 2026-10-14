@@ -54,5 +54,5 @@ The project is complete when:
 5. Native timing reports p50, p99, and p999 engine latency.
 6. A concurrency comparison documents workload, hardware, compiler, and build
    flags.
-7. The README and resume draft match measured behavior rather than intended
+7. The README and docs match measured behavior rather than intended
    behavior.
